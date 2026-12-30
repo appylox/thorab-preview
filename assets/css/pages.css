@@ -1,0 +1,104 @@
+/* Inner pages and additions for the Thorab redesign */
+.page-hero{background:radial-gradient(700px 360px at 85% 20%,#0f7f86 0%,transparent 60%),#06202b;color:#fff;padding:3.6rem 0 3.2rem}
+.page-hero h1{color:#fff;font-size:clamp(2rem,4.4vw,3.1rem)}
+.page-hero .lead{color:#cfe3e5;margin:0.8rem 0 0}
+.crumb{margin:0 0 .6rem;font-size:.92rem;color:#9fc3c8}
+.crumb a{color:#cfe3e5}
+.more-link{margin:1.6rem 0 0}
+.more-link a{color:var(--teal);font-weight:600}
+.sub-h{font-size:1.35rem;margin:2.4rem 0 .8rem}
+
+/* certificates */
+.certs.certs4{grid-template-columns:repeat(4,1fr)}
+.cert{margin:0;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.cert a{display:block;aspect-ratio:3/4;padding:.5rem;background:#fff}
+.certs a{aspect-ratio:auto}
+.cert img{width:100%;height:100%;object-fit:contain}
+.cert figcaption{padding:.8rem 1rem 1rem;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+.cert figcaption strong{display:block;color:var(--ink);font-family:var(--head);font-size:1.1rem}
+.cert figcaption a{display:inline;aspect-ratio:auto;padding:0;color:var(--teal);font-weight:600}
+.ph-missing{aspect-ratio:3/4;margin:.5rem;border:2px dashed #c98a00;border-radius:10px;background:#fff8e6;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:.4rem;padding:1rem;color:#7a5200}
+.ph-missing span{font:700 1.2rem var(--head)}
+.note{color:#9a6700;font-weight:600}
+
+/* awards */
+.awards{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;margin-top:2rem}
+.award{margin:0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.award a{display:block;background:#f3f6f6}
+.award img{display:block;width:100%;aspect-ratio:16/10;object-fit:contain}
+.award figcaption{padding:1rem 1.2rem 1.2rem;color:var(--muted)}
+.award figcaption strong{display:block;color:var(--ink);font-family:var(--head);font-size:1.2rem}
+.award figcaption span{display:block;font-size:.95rem;margin-top:.2rem}
+.awards-old{grid-template-columns:repeat(4,1fr)}
+.awards-old .award img{aspect-ratio:1/1}
+
+/* clients */
+.client{flex-direction:column;gap:.35rem}
+.client{display:flex;align-items:center;justify-content:center}
+.client img{max-height:78%}
+.client .cname{font-size:.8rem;color:var(--muted);text-align:center;line-height:1.2}
+.client.is-new{border-color:var(--teal)}
+
+/* products */
+.seg-nav{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.seg-nav a{text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem;font-weight:600;background:#fff}
+.seg-nav a:hover{background:var(--mist)}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fff}
+table.plist{width:100%;border-collapse:collapse;font-size:.97rem}
+.plist th,.plist td{padding:.7rem .8rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.plist th{background:var(--ink);color:#fff;font-weight:600;white-space:nowrap}
+.plist tbody tr:nth-child(even){background:var(--paper)}
+.plist td:first-child{color:var(--muted);width:3.5rem}
+.nutra td:nth-child(2){min-width:11rem}
+
+/* about */
+.media-frame img{border-radius:14px;width:100%}
+.facts-wide{grid-template-columns:repeat(3,1fr);margin-top:1rem}
+.ticks{margin:.4rem 0 0;padding-left:1.1rem;color:var(--muted)}
+.quote{margin-top:1.6rem;background:#fff;border-left:4px solid var(--amber);border-radius:10px;padding:1.2rem 1.4rem}
+.quote p{margin:.5rem 0 0;color:var(--muted)}
+.gallery-row{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:1.6rem}
+.gallery-row img{width:100%;height:280px;object-fit:cover;border-radius:12px}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:2.5rem;align-items:start}
+.contact-cards{display:grid;gap:1rem}
+.facts-card{border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:10px;padding:1rem 1.1rem;background:#fff}
+.facts-card h3{font-size:1.1rem;margin-bottom:.3rem}
+.facts-card p{margin:0;color:var(--muted)}
+.enquiry{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:1.6rem}
+.enquiry form{display:grid;gap:.9rem}
+.enquiry label{display:grid;gap:.3rem;font-weight:600}
+.enquiry input,.enquiry textarea{font:inherit;padding:.65rem .8rem;border:1px solid var(--line);border-radius:6px;background:#fff}
+.enquiry .btn{justify-self:start;cursor:pointer;font:600 1rem var(--body)}
+.form-note{margin:0;color:var(--muted);font-size:.9rem}
+
+/* install */
+.btn-install{background:#fff;color:var(--ink);cursor:pointer;font:600 1rem var(--body);border-color:#fff}
+.btn-install:hover{background:var(--mist)}
+.btn-install[hidden]{display:none}
+.install-help{margin:1rem 0 0;color:#cfe3e5;max-width:52ch;font-size:.95rem}
+.install-help[hidden]{display:none}
+
+@media(max-width:980px){.certs.certs4{grid-template-columns:repeat(2,1fr)}.awards-old{grid-template-columns:repeat(2,1fr)}.facts-wide{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){.contact-grid{grid-template-columns:1fr}.nav{gap:.9rem}}
+@media(max-width:600px){.certs.certs4,.awards,.awards-old,.facts-wide,.gallery-row{grid-template-columns:1fr}.gallery-row img{height:220px}}
+@media(max-width:600px){
+  .plist,.plist th,.plist td{font-size:.8rem}
+  .plist th,.plist td{padding:.45rem .4rem}
+  .plist th{white-space:normal}
+  .plist td:first-child{width:2rem}
+  .nutra td:nth-child(2){min-width:6rem}
+}
+@media(max-width:600px){
+  .table-wrap{overflow:visible;border:0;background:transparent;border-radius:0}
+  table.plist,table.plist tbody,table.plist tr,table.plist td{display:block;width:100%}
+  table.plist thead{display:none}
+  .plist tr{border:1px solid var(--line);border-radius:10px;background:#fff;margin-bottom:.7rem;padding:.45rem .2rem}
+  .plist tbody tr:nth-child(even){background:#fff}
+  .plist td,.plist td:first-child{border:0;padding:.2rem .8rem;width:auto;color:var(--ink)}
+  .plist td::before{content:attr(data-label);display:block;font-size:.7rem;letter-spacing:.03em;text-transform:uppercase;color:var(--teal);font-weight:600}
+  .nutra td:nth-child(2){min-width:0}
+}
+/* fab overlap fix: keep the floating Call us button clear of the glance card text on phones */
+@media(max-width:600px){.label dd{padding-right:5.2rem}}
